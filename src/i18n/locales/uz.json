@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "jobs": "Ish o‘rinlari",
+    "companies": "Kompaniyalar",
+    "categories": "Kategoriyalar",
+    "blog": "Blog",
+    "about": "Biz haqimizda",
+    "contact": "Bog‘lanish",
+    "login": "Kirish",
+    "register": "Ro‘yxatdan o‘tish",
+    "dashboard": "Dashboard",
+    "logout": "Chiqish",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Orzuingizdagi ishni toping",
+    "subtitle": "Minglab ish o‘rinlari, yetakchi kompaniyalar va professional imkoniyatlar — barchasi CAREERUP da",
+    "searchPlaceholder": "Ish nomi yoki kalit so‘z...",
+    "locationPlaceholder": "Shahar",
+    "searchBtn": "Qidirish",
+    "popular": "Mashhur qidiruvlar:"
+  },
+  "stats": {
+    "jobs": "Ish o‘rinlari",
+    "companies": "Kompaniyalar",
+    "candidates": "Nomzodlar",
+    "hired": "Ishga joylashganlar"
+  },
+  "jobs": {
+    "title": "Ish o‘rinlari",
+    "featured": "Tavsiya etilgan ishlar",
+    "latest": "Eng yangi ishlar",
+    "remote": "Masofaviy ishlar",
+    "apply": "Ariza yuborish",
+    "save": "Saqlash",
+    "saved": "Saqlangan",
+    "fullTime": "To‘liq stavka",
+    "partTime": "Yarim stavka",
+    "remote": "Masofaviy",
+    "internship": "Amaliyot",
+    "freelance": "Freelance",
+    "salary": "Maosh",
+    "experience": "Tajriba",
+    "posted": "Joylashtirilgan",
+    "noResults": "Ish topilmadi",
+    "filters": "Filterlar",
+    "clearFilters": "Tozalash",
+    "loadMore": "Yana yuklash"
+  },
+  "companies": {
+    "title": "Kompaniyalar",
+    "jobsCount": "ish o‘rni",
+    "viewJobs": "Ishlarni ko‘rish",
+    "about": "Kompaniya haqida"
+  },
+  "auth": {
+    "loginTitle": "Hisobingizga kiring",
+    "registerTitle": "Ro‘yxatdan o‘ting",
+    "email": "Email",
+    "password": "Parol",
+    "fullName": "To‘liq ism",
+    "confirmPassword": "Parolni tasdiqlang",
+    "forgotPassword": "Parolni unutdingizmi?",
+    "noAccount": "Hisobingiz yo‘qmi?",
+    "hasAccount": "Allaqachon hisobingiz bormi?",
+    "loginBtn": "Kirish",
+    "registerBtn": "Ro‘yxatdan o‘tish",
+    "or": "yoki",
+    "selectRole": "Rolni tanlang",
+    "jobSeeker": "Ish qidiruvchi",
+    "employer": "Ish beruvchi",
+    "demoNote": "Demo: seeker@demo.com / employer@demo.com / admin@demo.com — parol: demo123"
+  },
+  "footer": {
+    "about": "CAREERUP — O‘zbekistondagi eng yaxshi ish qidirish platformasi. Professional imkoniyatlar va yetakchi kompaniyalar.",
+    "quickLinks": "Tezkor havolalar",
+    "forJobSeekers": "Ish qidiruvchilar uchun",
+    "forEmployers": "Ish beruvchilar uchun",
+    "legal": "Huquqiy",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "edit": "Tahrirlash",
+    "delete": "O‘chirish",
+    "view": "Ko‘rish",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "search": "Qidirish",
+    "all": "Barchasi",
+    "yes": "Ha",
+    "no": "Yo‘q"
+  }
+}

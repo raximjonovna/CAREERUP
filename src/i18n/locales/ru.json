@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "Главная",
+    "jobs": "Вакансии",
+    "companies": "Компании",
+    "categories": "Категории",
+    "blog": "Блог",
+    "about": "О нас",
+    "contact": "Контакты",
+    "login": "Войти",
+    "register": "Регистрация",
+    "dashboard": "Панель",
+    "logout": "Выйти",
+    "profile": "Профиль"
+  },
+  "hero": {
+    "title": "Найдите работу мечты",
+    "subtitle": "Тысячи вакансий, ведущие компании и профессиональные возможности — всё на CAREERUP",
+    "searchPlaceholder": "Должность или ключевое слово...",
+    "locationPlaceholder": "Город",
+    "searchBtn": "Найти",
+    "popular": "Популярные поиски:"
+  },
+  "stats": {
+    "jobs": "Вакансий",
+    "companies": "Компаний",
+    "candidates": "Кандидатов",
+    "hired": "Трудоустроено"
+  },
+  "jobs": {
+    "title": "Вакансии",
+    "featured": "Рекомендуемые вакансии",
+    "latest": "Новые вакансии",
+    "remote": "Удалённая работа",
+    "apply": "Откликнуться",
+    "save": "Сохранить",
+    "saved": "Сохранено",
+    "fullTime": "Полная занятость",
+    "partTime": "Частичная занятость",
+    "remote": "Удалённо",
+    "internship": "Стажировка",
+    "freelance": "Фриланс",
+    "salary": "Зарплата",
+    "experience": "Опыт",
+    "posted": "Опубликовано",
+    "noResults": "Вакансии не найдены",
+    "filters": "Фильтры",
+    "clearFilters": "Очистить",
+    "loadMore": "Загрузить ещё"
+  },
+  "companies": {
+    "title": "Компании",
+    "jobsCount": "вакансий",
+    "viewJobs": "Смотреть вакансии",
+    "about": "О компании"
+  },
+  "auth": {
+    "loginTitle": "Войдите в аккаунт",
+    "registerTitle": "Зарегистрируйтесь",
+    "email": "Email",
+    "password": "Пароль",
+    "fullName": "Полное имя",
+    "confirmPassword": "Подтвердите пароль",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "loginBtn": "Войти",
+    "registerBtn": "Зарегистрироваться",
+    "or": "или",
+    "selectRole": "Выберите роль",
+    "jobSeeker": "Соискатель",
+    "employer": "Работодатель",
+    "demoNote": "Демо: seeker@demo.com / employer@demo.com / admin@demo.com — пароль: demo123"
+  },
+  "footer": {
+    "about": "CAREERUP — лучшая платформа для поиска работы в Узбекистане. Профессиональные возможности и ведущие компании.",
+    "quickLinks": "Быстрые ссылки",
+    "forJobSeekers": "Для соискателей",
+    "forEmployers": "Для работодателей",
+    "legal": "Правовая информация",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "rights": "Все права защищены."
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "retry": "Повторить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "view": "Смотреть",
+    "back": "Назад",
+    "next": "Далее",
+    "search": "Поиск",
+    "all": "Все",
+    "yes": "Да",
+    "no": "Нет"
+  }
+}

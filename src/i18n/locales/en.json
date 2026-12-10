@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "companies": "Companies",
+    "categories": "Categories",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "register": "Sign up",
+    "dashboard": "Dashboard",
+    "logout": "Log out",
+    "profile": "Profile"
+  },
+  "hero": {
+    "title": "Find your dream job",
+    "subtitle": "Thousands of jobs, top companies and professional opportunities — all on CAREERUP",
+    "searchPlaceholder": "Job title or keyword...",
+    "locationPlaceholder": "City",
+    "searchBtn": "Search",
+    "popular": "Popular searches:"
+  },
+  "stats": {
+    "jobs": "Jobs",
+    "companies": "Companies",
+    "candidates": "Candidates",
+    "hired": "Hired"
+  },
+  "jobs": {
+    "title": "Jobs",
+    "featured": "Featured jobs",
+    "latest": "Latest jobs",
+    "remote": "Remote jobs",
+    "apply": "Apply now",
+    "save": "Save",
+    "saved": "Saved",
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "remote": "Remote",
+    "internship": "Internship",
+    "freelance": "Freelance",
+    "salary": "Salary",
+    "experience": "Experience",
+    "posted": "Posted",
+    "noResults": "No jobs found",
+    "filters": "Filters",
+    "clearFilters": "Clear filters",
+    "loadMore": "Load more"
+  },
+  "companies": {
+    "title": "Companies",
+    "jobsCount": "jobs",
+    "viewJobs": "View jobs",
+    "about": "About company"
+  },
+  "auth": {
+    "loginTitle": "Log in to your account",
+    "registerTitle": "Create an account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginBtn": "Log in",
+    "registerBtn": "Sign up",
+    "or": "or",
+    "selectRole": "Select role",
+    "jobSeeker": "Job Seeker",
+    "employer": "Employer",
+    "demoNote": "Demo: seeker@demo.com / employer@demo.com / admin@demo.com — password: demo123"
+  },
+  "footer": {
+    "about": "CAREERUP — the best job search platform in Uzbekistan. Professional opportunities and top companies.",
+    "quickLinks": "Quick links",
+    "forJobSeekers": "For job seekers",
+    "forEmployers": "For employers",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No"
+  }
+}
